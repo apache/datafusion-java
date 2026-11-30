@@ -1338,7 +1338,7 @@ dependencies = [
 
 [[package]]
 name = "datafusion-jni"
-version = "0.1.0"
+version = "56.0.0"
 dependencies = [
  "arrow",
  "async-trait",
@@ -1360,7 +1360,7 @@ dependencies = [
 
 [[package]]
 name = "datafusion-jni-common"
-version = "0.1.0"
+version = "56.0.0"
 dependencies = [
  "datafusion",
  "futures",

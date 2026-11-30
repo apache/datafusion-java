@@ -26,7 +26,7 @@ members = [
 # via `version.workspace = true` / `edition.workspace = true` etc.; a single
 # bump here re-versions the whole workspace.
 [workspace.package]
-version = "0.1.0"
+version = "56.0.0"
 edition = "2021"
 license = "Apache-2.0"
 repository = "https://github.com/apache/datafusion-java"
